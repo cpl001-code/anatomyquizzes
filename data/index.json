@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T14:17:40+00:00",
+ "generated": "2026-11-29T14:36:43+00:00",
  "menu": {
   "systems": [
    "Skeletal System",
@@ -1238,21 +1238,6 @@
    "structures": 28,
    "path": "scenes/sys_thyroid_parathyroid_posterior",
    "url": "thyroid-parathyroid-glands-posterior"
-  },
-  {
-   "id": "sys_suprarenal_glands_pancreas_anterior",
-   "title": "Suprarenal glands and pancreas (anterior)",
-   "region": "abdomen",
-   "lab": "Suprarenal Glands and Pancreas",
-   "view": "anterior",
-   "nav": [
-    "Endocrine System",
-    "Abdomen",
-    "Suprarenal Glands"
-   ],
-   "structures": 6,
-   "path": "scenes/sys_suprarenal_glands_pancreas_anterior",
-   "url": "suprarenal-glands-pancreas-anterior"
   },
   {
    "id": "cv_ekg_chest_electrodes_anterior",
