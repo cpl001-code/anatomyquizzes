@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T14:36:43+00:00",
+ "generated": "2026-11-29T14:56:53+00:00",
  "menu": {
   "systems": [
    "Skeletal System",
@@ -293,21 +293,6 @@
    "structures": 15,
    "path": "scenes/sk_foot_bones_dorsal",
    "url": "bones-foot-dorsal"
-  },
-  {
-   "id": "jt_vertebral_ligaments_lumbar_lateral",
-   "title": "Ligaments of the lumbar vertebral column (right lateral)",
-   "region": "back",
-   "lab": "Vertebral Column",
-   "view": "lateral_right",
-   "nav": [
-    "Joints and Ligaments",
-    "Back",
-    "Vertebral Column"
-   ],
-   "structures": 9,
-   "path": "scenes/jt_vertebral_ligaments_lumbar_lateral",
-   "url": "ligaments-lumbar-vertebral-column-right-lateral"
   },
   {
    "id": "mu_extraocular_muscles_lateral_right",
