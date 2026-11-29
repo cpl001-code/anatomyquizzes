@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T03:38:40+00:00",
+ "generated": "2026-11-29T14:17:40+00:00",
  "menu": {
   "systems": [
    "Skeletal System",
@@ -85,6 +85,21 @@
    "url": "bones-skull-anterior"
   },
   {
+   "id": "sk_skull_base_inferior",
+   "title": "Bones of the base of the skull (inferior)",
+   "region": "head_and_neck",
+   "lab": "Skull",
+   "view": "inferior",
+   "nav": [
+    "Skeletal System",
+    "Head and Neck",
+    "Skull"
+   ],
+   "structures": 9,
+   "path": "scenes/sk_skull_base_inferior",
+   "url": "bones-base-skull-inferior"
+  },
+  {
    "id": "sk_skull_calvaria_superior",
    "title": "Skull from above: bones and sutures (superior)",
    "region": "head_and_neck",
@@ -113,6 +128,21 @@
    "structures": 5,
    "path": "scenes/sk_skull_posterior",
    "url": "skull-from-behind-bones-sutures-posterior"
+  },
+  {
+   "id": "sk_upper_teeth_inferior",
+   "title": "Upper teeth and hard palate (inferior)",
+   "region": "head_and_neck",
+   "lab": "Skull",
+   "view": "inferior",
+   "nav": [
+    "Skeletal System",
+    "Head and Neck",
+    "Teeth"
+   ],
+   "structures": 9,
+   "path": "scenes/sk_upper_teeth_inferior",
+   "url": "upper-teeth-hard-palate-inferior"
   },
   {
    "id": "sk_lower_teeth_superior",
@@ -310,6 +340,21 @@
    "url": "extraocular-muscles-right-eye-superior"
   },
   {
+   "id": "mu_mastication_scalp_parotid_lateral_right",
+   "title": "Temporalis, masseter, the scalp, and the parotid gland (right lateral)",
+   "region": "head_neck",
+   "lab": "Face",
+   "view": "lateral_right",
+   "nav": [
+    "Muscular System",
+    "Head and Neck",
+    "Face"
+   ],
+   "structures": 8,
+   "path": "scenes/mu_mastication_scalp_parotid_lateral_right",
+   "url": "temporalis-masseter-scalp-parotid-gland-right-lateral"
+  },
+  {
    "id": "mu_pterygoid_muscles_posterior",
    "title": "Pterygoid muscles (posterior)",
    "region": "head_and_neck",
@@ -353,6 +398,21 @@
    "structures": 6,
    "path": "scenes/mu_suboccipital_muscles_posterior",
    "url": "suboccipital-muscles-posterior"
+  },
+  {
+   "id": "mu_prevertebral_scalene_muscles_anterior",
+   "title": "Prevertebral and scalene muscles (anterior)",
+   "region": "head_and_neck",
+   "lab": "Neck",
+   "view": "anterior",
+   "nav": [
+    "Muscular System",
+    "Head and Neck",
+    "Neck"
+   ],
+   "structures": 17,
+   "path": "scenes/mu_prevertebral_scalene_muscles_anterior",
+   "url": "prevertebral-scalene-muscles-anterior"
   },
   {
    "id": "mu_neck_hyoid_muscles_anterior",
@@ -518,6 +578,21 @@
    "structures": 6,
    "path": "scenes/ul_hand_deep_muscles_palmar",
    "url": "deep-muscles-palm"
+  },
+  {
+   "id": "mu_abdominal_wall_anterior",
+   "title": "Muscles of the anterior abdominal wall in layers (anterior)",
+   "region": "abdomen",
+   "lab": "Abdominal Wall",
+   "view": "anterior",
+   "nav": [
+    "Muscular System",
+    "Abdomen",
+    "Abdominal Wall"
+   ],
+   "structures": 7,
+   "path": "scenes/mu_abdominal_wall_anterior",
+   "url": "muscles-anterior-abdominal-wall-layers"
   },
   {
    "id": "mu_posterior_abdominal_wall_anterior",
@@ -965,7 +1040,7 @@
     "Abdomen",
     "Aorta and Branches"
    ],
-   "structures": 25,
+   "structures": 26,
    "path": "scenes/sys_abdominal_aorta_branches_anterior",
    "url": "abdominal-aorta-branches-anterior"
   },
@@ -1100,7 +1175,7 @@
     "Abdomen",
     "Stomach and Pancreas"
    ],
-   "structures": 16,
+   "structures": 18,
    "path": "scenes/sys_stomach_pancreas_spleen_anterior",
    "url": "stomach-duodenum-pancreas-spleen-anterior-liver-removed"
   },
