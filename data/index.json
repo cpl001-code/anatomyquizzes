@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T14:56:53+00:00",
+ "generated": "2026-12-01T12:58:23+00:00",
  "menu": {
   "systems": [
    "Skeletal System",
@@ -43,7 +43,8 @@
    "Ankle",
    "Foot",
    "Electrode Placement",
-   "What the Leads See"
+   "What the Leads See",
+   "Cranial Nerves"
   ],
   "show_empty_systems": true,
   "concept": {
@@ -98,6 +99,21 @@
    "structures": 9,
    "path": "scenes/sk_skull_base_inferior",
    "url": "bones-base-skull-inferior"
+  },
+  {
+   "id": "sk_orbit_bones_anterior",
+   "title": "Bones of the orbit (anterior)",
+   "region": "head_and_neck",
+   "lab": "Skull",
+   "view": "anterior",
+   "nav": [
+    "Skeletal System",
+    "Head and Neck",
+    "Skull"
+   ],
+   "structures": 12,
+   "path": "scenes/sk_orbit_bones_anterior",
+   "url": "bones-orbit-anterior"
   },
   {
    "id": "sk_skull_calvaria_superior",
