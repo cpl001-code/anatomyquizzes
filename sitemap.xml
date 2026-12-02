@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://anatomyquizzes.com/</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://anatomyquizzes.com/quizzes/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://anatomyquizzes.com/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://anatomyquizzes.com/quizzes/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://anatomyquizzes.com/quizzes/bones-skull-right-lateral/</loc><lastmod>2026-11-25</lastmod><image:image><image:loc>https://anatomyquizzes.com/scenes/sk_skull_bones_lateral_right/bones-skull-right-lateral.f378db2eee.webp</image:loc></image:image><image:image><image:loc>https://anatomyquizzes.com/scenes/sk_skull_bones_lateral_right_colour/bones-skull-right-lateral-color-coded.46920bfb57.webp</image:loc></image:image></url>
   <url><loc>https://anatomyquizzes.com/quizzes/bones-skull-anterior/</loc><lastmod>2026-11-29</lastmod><image:image><image:loc>https://anatomyquizzes.com/scenes/sk_skull_bones_anterior/bones-skull-anterior.a017d6eb25.webp</image:loc></image:image></url>
   <url><loc>https://anatomyquizzes.com/quizzes/bones-base-skull-inferior/</loc><lastmod>2026-11-29</lastmod><image:image><image:loc>https://anatomyquizzes.com/scenes/sk_skull_base_inferior/bones-base-skull-inferior.26c2de7c79.webp</image:loc></image:image></url>
@@ -62,6 +62,7 @@
   <url><loc>https://anatomyquizzes.com/quizzes/gyri-medial-surface-cerebral-hemisphere-view/</loc><lastmod>2026-11-26</lastmod><image:image><image:loc>https://anatomyquizzes.com/scenes/sys_brain_gyri_medial/gyri-medial-surface-cerebral-hemisphere-view.22d95097fa.webp</image:loc></image:image></url>
   <url><loc>https://anatomyquizzes.com/quizzes/ventricles-brain-lateral/</loc><lastmod>2026-11-26</lastmod><image:image><image:loc>https://anatomyquizzes.com/scenes/nv_ventricles_lateral_left/ventricles-brain-lateral.e2b4ce7f1d.webp</image:loc></image:image></url>
   <url><loc>https://anatomyquizzes.com/quizzes/brachial-plexus-anterior/</loc><lastmod>2026-11-26</lastmod><image:image><image:loc>https://anatomyquizzes.com/scenes/sys_brachial_plexus_arm_nerves_anterior/brachial-plexus-anterior.fb4c2f2acd.webp</image:loc></image:image></url>
+  <url><loc>https://anatomyquizzes.com/quizzes/nerves-hand-palmar/</loc><lastmod>2026-12-02</lastmod><image:image><image:loc>https://anatomyquizzes.com/scenes/nv_hand_nerves_palmar/nerves-hand-palmar.dfa5e92c46.webp</image:loc></image:image></url>
   <url><loc>https://anatomyquizzes.com/quizzes/veins-upper-limb-anterior/</loc><lastmod>2026-11-26</lastmod><image:image><image:loc>https://anatomyquizzes.com/scenes/cv_upper_limb_veins_anterior/veins-upper-limb-anterior.7c6be04b41.webp</image:loc></image:image></url>
   <url><loc>https://anatomyquizzes.com/quizzes/arteries-hand-palmar/</loc><lastmod>2026-11-28</lastmod><image:image><image:loc>https://anatomyquizzes.com/scenes/cv_hand_arteries_palmar/arteries-hand-palmar.ff073a08cf.webp</image:loc></image:image></url>
   <url><loc>https://anatomyquizzes.com/quizzes/heart-great-vessels-anterior/</loc><lastmod>2026-11-27</lastmod><image:image><image:loc>https://anatomyquizzes.com/scenes/sys_heart_great_vessels_anterior/heart-great-vessels-anterior.4d84e96cea.webp</image:loc></image:image></url>
