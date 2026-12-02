@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T02:15:49+00:00",
+ "generated": "2026-12-02T02:26:15+00:00",
  "menu": {
   "systems": [
    "Skeletal System",
@@ -341,6 +341,21 @@
    "url": "extraocular-muscles-right-eye-superior"
   },
   {
+   "id": "mu_face_muscles_anterior",
+   "title": "Muscles of the face (anterior)",
+   "region": "head_and_neck",
+   "lab": "Face",
+   "view": "anterior",
+   "nav": [
+    "Muscular System",
+    "Head and Neck",
+    "Face"
+   ],
+   "structures": 16,
+   "path": "scenes/mu_face_muscles_anterior",
+   "url": "muscles-face-anterior"
+  },
+  {
    "id": "mu_mastication_scalp_parotid_lateral_right",
    "title": "Temporalis, masseter, the scalp, and the parotid gland (right lateral)",
    "region": "head_neck",
@@ -506,6 +521,21 @@
    "url": "anterior-arm-muscles"
   },
   {
+   "id": "mu_cubital_fossa_anterior",
+   "title": "Cubital fossa (anterior)",
+   "region": "upper_limb",
+   "lab": "Forearm, Cubital Fossa, and Elbow Joint",
+   "view": "anterior",
+   "nav": [
+    "Muscular System",
+    "Upper Body",
+    "Elbow"
+   ],
+   "structures": 11,
+   "path": "scenes/mu_cubital_fossa_anterior",
+   "url": "cubital-fossa-anterior"
+  },
+  {
    "id": "ul_anterior_forearm_superficial_muscles_anterior",
    "title": "Superficial muscles of the anterior forearm (anterior)",
    "region": "upper_limb",
@@ -606,7 +636,7 @@
     "Abdomen",
     "Posterior Abdominal Wall"
    ],
-   "structures": 6,
+   "structures": 5,
    "path": "scenes/mu_posterior_abdominal_wall_anterior",
    "url": "muscles-posterior-abdominal-wall-anterior"
   },
@@ -971,6 +1001,21 @@
    "url": "nerves-hand-palmar"
   },
   {
+   "id": "cv_head_neck_veins_lateral_right",
+   "title": "Veins of the head and neck (lateral)",
+   "region": "head_and_neck",
+   "lab": "Neck",
+   "view": "lateral_right",
+   "nav": [
+    "Cardiovascular System",
+    "Head and Neck",
+    "Neck"
+   ],
+   "structures": 13,
+   "path": "scenes/cv_head_neck_veins_lateral_right",
+   "url": "veins-head-neck-lateral"
+  },
+  {
    "id": "cv_upper_limb_veins_anterior",
    "title": "Veins of the upper limb (anterior)",
    "region": "upper_limb",
@@ -1179,6 +1224,21 @@
    "structures": 7,
    "path": "scenes/dg_liver_segments_anterior_colour",
    "url": "segments-liver-anterior-color-coded"
+  },
+  {
+   "id": "dg_liver_visceral_surface_inferior_colour",
+   "title": "Segments of the liver on the visceral surface, color-coded (inferior)",
+   "region": "abdomen",
+   "lab": "Liver",
+   "view": "inferior",
+   "nav": [
+    "Digestive System",
+    "Abdomen",
+    "Liver"
+   ],
+   "structures": 7,
+   "path": "scenes/dg_liver_visceral_surface_inferior_colour",
+   "url": "segments-liver-visceral-surface-color-coded-inferior"
   },
   {
    "id": "sys_stomach_pancreas_spleen_anterior",
