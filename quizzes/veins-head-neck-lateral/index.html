@@ -1038,7 +1038,7 @@ a.btn { display: inline-block; text-decoration: none; }
     if (!Q || !Q.loaded) return;
     Q.mode = MODE; Q.run = (Q.run || 0) + 1; Q.right = 0; Q.answered = false;
     if (Q.flash) { clearTimeout(Q.flash); Q.flash = null; }
-    Q.state = "play"; Q.order = shuffle(Q.list.slice()); Q.i = 0; Q.misses = 0; track("quiz_start", { mode: Q.mode });
+    Q.state = "play"; Q.order = shuffle(Q.list.slice()); Q.i = 0; Q.misses = 0; Q.tried = {}; track("quiz_start", { mode: Q.mode });
     clearGlow(); clearTag();
     Q.dots.forEach(function (d) { d.className = "dot"; d.disabled = Q.mode === "test"; });   // in Test nothing is clicked on the picture
     var p = $("panel"); p.textContent = ""; p.classList.remove("reading");
@@ -1082,11 +1082,13 @@ a.btn { display: inline-block; text-decoration: none; }
       glow(want);
       if (Q.flash) clearTimeout(Q.flash);
       Q.flash = setTimeout(clearGlow, 650);
-      Q.i++;
+      Q.i++; Q.tried = {};
       if (Q.i >= Q.order.length) return finish();
       paintWord(); paintCount();
     } else {
-      Q.misses++;
+      // A wrong dot counts once for the name being asked: clicking the same wrong dot again is free
+      Q.tried = Q.tried || {};
+      if (!Q.tried[s.id]) { Q.tried[s.id] = 1; Q.misses++; }
       d.classList.add("wrong");
       setTimeout(function () { d.classList.remove("wrong"); }, 550);
       bump($("word"), "shake");
