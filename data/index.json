@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T12:13:11+00:00",
+ "generated": "2026-12-03T14:17:24+00:00",
  "menu": {
   "systems": [
    "Skeletal System",
@@ -1001,6 +1001,36 @@
    "url": "nerves-hand-palmar"
   },
   {
+   "id": "nv_foot_nerves_plantar",
+   "title": "Nerves of the sole of the foot (plantar)",
+   "region": "lower_limb",
+   "lab": "Foot",
+   "view": "inferior",
+   "nav": [
+    "Nervous System",
+    "Lower Body",
+    "Foot"
+   ],
+   "structures": 4,
+   "path": "scenes/nv_foot_nerves_plantar",
+   "url": "nerves-sole-foot-plantar"
+  },
+  {
+   "id": "cv_head_neck_arteries_lateral_right",
+   "title": "Arteries of the head and neck (lateral)",
+   "region": "head_and_neck",
+   "lab": "Neck",
+   "view": "lateral_right",
+   "nav": [
+    "Cardiovascular System",
+    "Head and Neck",
+    "Neck"
+   ],
+   "structures": 19,
+   "path": "scenes/cv_head_neck_arteries_lateral_right",
+   "url": "arteries-head-neck-lateral"
+  },
+  {
    "id": "cv_head_neck_veins_lateral_right",
    "title": "Veins of the head and neck (lateral)",
    "region": "head_and_neck",
@@ -1074,6 +1104,21 @@
    "structures": 12,
    "path": "scenes/cv_heart_great_vessels_posterior",
    "url": "heart-chambers-coronary-vessels-posterior"
+  },
+  {
+   "id": "cv_heart_diaphragmatic_surface_inferior",
+   "title": "Heart, diaphragmatic surface and coronary vessels (inferior)",
+   "region": "thorax",
+   "lab": "Heart",
+   "view": "inferior",
+   "nav": [
+    "Cardiovascular System",
+    "Thorax",
+    "Heart"
+   ],
+   "structures": 11,
+   "path": "scenes/cv_heart_diaphragmatic_surface_inferior",
+   "url": "heart-diaphragmatic-surface-coronary-vessels-inferior"
   },
   {
    "id": "cv_azygos_thoracic_aorta_anterior",
@@ -1179,6 +1224,21 @@
    "structures": 12,
    "path": "scenes/sys_tracheobronchial_tree_anterior",
    "url": "trachea-bronchial-tree-anterior"
+  },
+  {
+   "id": "rs_segmental_bronchi_right_anterior",
+   "title": "Segmental bronchi of the right lung (anterior)",
+   "region": "thorax",
+   "lab": "Thoracic Wall and Lungs",
+   "view": "anterior",
+   "nav": [
+    "Respiratory System",
+    "Thorax",
+    "Trachea and Bronchi"
+   ],
+   "structures": 16,
+   "path": "scenes/rs_segmental_bronchi_right_anterior",
+   "url": "segmental-bronchi-right-lung-anterior"
   },
   {
    "id": "dg_pharynx_muscles_posterior",
